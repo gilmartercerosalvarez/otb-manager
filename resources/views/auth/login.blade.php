@@ -2,7 +2,7 @@
     <div class="mb-6">
         <h1 class="text-xl font-semibold text-brand dark:text-[#EDEDEC]">{{ __('Log in') }}</h1>
         <p class="mt-1 text-sm text-brand-muted dark:text-[#A1A09A]">
-            {{ __('Sign in to your account to continue.') }}
+            {{ __('Log in en tu cuenta para continuar.') }}
         </p>
     </div>
 
@@ -26,12 +26,12 @@
         <div class="flex items-center justify-between mt-4">
             <label for="remember_me" class="inline-flex items-center">
                 <input id="remember_me" type="checkbox" class="rounded border-[#e3e3e0] dark:border-[#3E3E3A] text-brand-accent shadow-sm focus:ring-brand-accent" name="remember">
-                <span class="ms-2 text-sm text-brand-muted dark:text-[#A1A09A]">{{ __('Remember me') }}</span>
+                <span class="ms-2 text-sm text-brand-muted dark:text-[#A1A09A]">{{ __('Recordarme') }}</span>
             </label>
 
             @if (Route::has('password.request'))
                 <a class="text-sm text-brand-muted dark:text-[#A1A09A] hover:text-brand dark:hover:text-[#EDEDEC] underline" href="{{ route('password.request') }}">
-                    {{ __('Forgot your password?') }}
+                    {{ __('Olvidaste tu contraseña?') }}
                 </a>
             @endif
         </div>
@@ -45,9 +45,9 @@
 
     @if (Route::has('register'))
         <p class="mt-6 text-center text-sm text-brand-muted dark:text-[#A1A09A]">
-            {{ __('Need an account?') }}
+            {{ __('Necesitas una cuenta?') }}
             <a href="{{ route('register') }}" class="font-medium text-brand-accent hover:underline">
-                {{ __('Register') }}
+                {{ __('Registrate') }}
             </a>
         </p>
     @endif

@@ -2,7 +2,7 @@
     <div class="mb-6">
         <h1 class="text-xl font-semibold text-brand dark:text-[#EDEDEC]">{{ __('Reset password') }}</h1>
         <p class="text-sm text-brand-muted dark:text-[#A1A09A]">
-            {{ __('Forgot your password? No problem. Just let us know your email address and we will email you a password reset link that will allow you to choose a new one.') }}
+            {{ __('Olvidaste tu contraseña? No problem. Just let us know your email address and we will email you a password reset link that will allow you to choose a new one.') }}
         </p>
     </div>
 
